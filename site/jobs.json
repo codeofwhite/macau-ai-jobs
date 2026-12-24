@@ -1,0 +1,728 @@
+{
+  "updated": "2026-12-24T19:51+08:00",
+  "total": 100,
+  "jobs": [
+    {
+      "id": "146",
+      "title": "高級開發工程師（大疆 PSDK 方向）",
+      "company": "廣州天勤數字科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/146",
+      "degree": "學士（3 年以上嵌入式軟件開發，至少 1 個 PSDK 落地項目）",
+      "experience": "3 年或以上",
+      "language": "普通話",
+      "subject": "計算機、自動化、電子信息、軟件工程",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "3",
+      "salary": "MOP 18,000 – 25,000",
+      "low": 18000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "C++",
+        "Linux"
+      ],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "138",
+      "title": "算法工程師（圖像方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/138",
+      "degree": "碩士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "計算機、軟件工程、電子信息、通信、自動化、機器人、微電子",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 15,000 – 22,000",
+      "low": 15000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "芯片",
+        "硬件",
+        "NPU",
+        "編譯器",
+        "量化"
+      ],
+      "tags": [
+        "視覺感知",
+        "推理與系統",
+        "語音與語言"
+      ]
+    },
+    {
+      "id": "137",
+      "title": "軟件開發工程師（IPC 方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/137",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "計算機、軟件工程、電子信息、通信、自動化、機器人、微電子",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 14,000 – 15,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "136",
+      "title": "軟件開發工程師（OS/SDK 方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/136",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "計算機、軟件工程、電子信息、自動化、機器人、微電子",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 14,000 – 15,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "ROS2",
+        "SLAM",
+        "導航"
+      ],
+      "tags": [
+        "機器人",
+        "視覺感知"
+      ]
+    },
+    {
+      "id": "132",
+      "title": "算法工程師（圖像方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/132",
+      "degree": "碩士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "自動化、機械、計算機、信息、控制工程",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 15,000 – 22,000",
+      "low": 15000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "視覺",
+        "目標檢測",
+        "分割"
+      ],
+      "tags": [
+        "視覺感知"
+      ]
+    },
+    {
+      "id": "131",
+      "title": "嵌入式軟件工程師（系統平臺方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/131",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "自動化、機械、計算機、信息、控制工程",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 14,000 – 15,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "嵌入式",
+        "Linux",
+        "RTOS"
+      ],
+      "tags": [
+        "機器人"
+      ]
+    },
+    {
+      "id": "130",
+      "title": "嵌入式軟件工程師（導航&運動方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/130",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "自動化、機械、計算機、信息、控制工程",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 14,000 – 15,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "嵌入式",
+        "導航",
+        "控制",
+        "SLAM"
+      ],
+      "tags": [
+        "機器人"
+      ]
+    },
+    {
+      "id": "129",
+      "title": "算法工程師（大模型方向）",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/129",
+      "degree": "碩士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "自動化、機械、計算機、信息、控制工程",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 15,000 – 22,000",
+      "low": 15000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "圖像分類",
+        "目標檢測",
+        "分割",
+        "抓取點識別",
+        "多模態",
+        "感知",
+        "Agent"
+      ],
+      "tags": [
+        "機器人",
+        "大模型",
+        "視覺感知"
+      ]
+    },
+    {
+      "id": "128",
+      "title": "傳感器開發工程師",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/128",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "計算機、數學、機電、電子、光學",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 14,000 – 15,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "傳感器融合"
+      ],
+      "tags": [
+        "機器人",
+        "視覺感知"
+      ]
+    },
+    {
+      "id": "127",
+      "title": "傳感器算法工程師",
+      "company": "一微科技（澳門）一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/127",
+      "degree": "碩士",
+      "experience": "無需經驗",
+      "language": "普通話",
+      "subject": "計算機、機器視覺、自動化、光學、測控、電子",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 15,000 – 22,000",
+      "low": 15000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "硬件"
+      ],
+      "tags": [
+        "視覺感知"
+      ]
+    },
+    {
+      "id": "124",
+      "title": "安卓軟件工程師",
+      "company": "普強（國際）科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/124",
+      "degree": "學士",
+      "experience": "3–5 年",
+      "language": "良好廣東話及英語",
+      "subject": "計算機、知識管理",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 24,000 – 36,000",
+      "low": 24000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "Kotlin"
+      ],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "123",
+      "title": "NLP 算法工程師",
+      "company": "普強（國際）科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/123",
+      "degree": "學士",
+      "experience": "1–2 年",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "人工智能、自然語言處理、計算機科學",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 14,000 – 20,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "推理",
+        "Agent",
+        "RAG",
+        "Python",
+        "PyTorch",
+        "Transformer"
+      ],
+      "tags": [
+        "大模型",
+        "推理與系統",
+        "語音與語言"
+      ]
+    },
+    {
+      "id": "122",
+      "title": "語音識別算法工程師",
+      "company": "普強（國際）科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/122",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "電腦科學、電子工程、信號處理",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 24,000 – 36,000",
+      "low": 24000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "語音識別",
+        "C++",
+        "Python",
+        "Linux"
+      ],
+      "tags": [
+        "語音與語言"
+      ]
+    },
+    {
+      "id": "118",
+      "title": "芯片架構與性能仿真工程師",
+      "company": "寒序集成電路（珠海橫琴）有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/118",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好普通話及英語",
+      "subject": "信息與通信技術",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 14,000 – 19,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "芯片",
+        "Python",
+        "C++"
+      ],
+      "tags": [
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "117",
+      "title": "算子與編譯器工程師",
+      "company": "寒序集成電路（珠海橫琴）有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/117",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好普通話及英語",
+      "subject": "信息與通信技術",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 14,000 – 19,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "編譯器",
+        "推理",
+        "Python",
+        "C++",
+        "CUDA",
+        "Triton",
+        "MLIR"
+      ],
+      "tags": [
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "116",
+      "title": "大模型算法工程師",
+      "company": "寒序集成電路（珠海橫琴）有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/116",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好普通話及英語",
+      "subject": "信息與通信技術",
+      "place": "澳門及橫琴",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 14,000 – 19,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "多模態",
+        "推理",
+        "Python",
+        "PyTorch",
+        "Transformer",
+        "量化"
+      ],
+      "tags": [
+        "大模型",
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "107",
+      "title": "遊戲開發助理工程師",
+      "company": "澳門靈隱科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/107",
+      "degree": "學士",
+      "experience": "3–5 年",
+      "language": "良好普通話，基本廣東話及英語",
+      "subject": "資訊科技、軟件工程",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "3",
+      "salary": "MOP 20,000 – 24,000",
+      "low": 20000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "Unity"
+      ],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "99",
+      "title": "嵌入式工程師",
+      "company": "澳門鋼鐵俠科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/99",
+      "degree": "碩士",
+      "experience": "1–2 年",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "電子、自動化或電腦",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 15,000 – 25,000",
+      "low": 15000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "嵌入式",
+        "C++"
+      ],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "98",
+      "title": "智慧演算法工程師",
+      "company": "澳門鋼鐵俠科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/98",
+      "degree": "碩士",
+      "experience": "1–2 年",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "人工智能、自動化",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "5",
+      "salary": "MOP 15,000 – 25,000",
+      "low": 15000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "自動駕駛",
+        "視覺",
+        "感知",
+        "目標檢測",
+        "Linux",
+        "C++",
+        "Python"
+      ],
+      "tags": [
+        "視覺感知"
+      ]
+    },
+    {
+      "id": "93",
+      "title": "軟體工程師",
+      "company": "澳門歐森斯科技一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/93",
+      "degree": "學士（少於1年）",
+      "experience": "無需經驗",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "資訊科技、軟件工程",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "3",
+      "salary": "MOP 14,000 – 25,000",
+      "low": 14000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "視覺"
+      ],
+      "tags": [
+        "視覺感知",
+        "語音與語言"
+      ]
+    },
+    {
+      "id": "89",
+      "title": "軟件工程師",
+      "company": "澳門達成科技有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/89",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "資訊科技、資訊與通信技術",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 18,000 – 26,000",
+      "low": 18000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "硬件"
+      ],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "74",
+      "title": "軟體工程師",
+      "company": "澳門產業技術研究院（營運 DSA 開發實驗室）",
+      "url": "https://www.mitic.mo/talent/jobs/74",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "電腦、軟體工程",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 20,000 – 50,000",
+      "low": 20000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "分佈式",
+        "C++",
+        "Linux"
+      ],
+      "tags": [
+        "大模型",
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "73",
+      "title": "高性能數字人工智慧加速器設計工程師",
+      "company": "澳門產業技術研究院（營運 DSA 開發實驗室）",
+      "url": "https://www.mitic.mo/talent/jobs/73",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "微電子、積體電路、電腦、人工智能",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 20,000 – 50,000",
+      "low": 20000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "Transformer",
+        "量化",
+        "FPGA",
+        "Verilog",
+        "Python",
+        "C++"
+      ],
+      "tags": [
+        "大模型",
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "72",
+      "title": "端側/邊緣大模型軟硬協同優化工程師",
+      "company": "澳門產業技術研究院（營運 DSA 開發實驗室）",
+      "url": "https://www.mitic.mo/talent/jobs/72",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "良好廣東話及普通話，基本英語",
+      "subject": "微電子、積體電路、電腦、人工智能",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 20,000 – 50,000",
+      "low": 20000,
+      "published": "2026-11-03",
+      "deadline": null,
+      "skills": [
+        "硬件",
+        "量化",
+        "嵌入式",
+        "FPGA",
+        "芯片",
+        "Python",
+        "C++",
+        "PyTorch",
+        "TensorFlow",
+        "Verilog"
+      ],
+      "tags": [
+        "大模型",
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "59",
+      "title": "開發顧問",
+      "company": "用友軟件（澳門）有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/59",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "—",
+      "subject": "—",
+      "place": "澳門",
+      "kind": "全職",
+      "seats": "1",
+      "salary": "MOP 13,000 – 18,000",
+      "low": 13000,
+      "published": "2026-10-07",
+      "deadline": null,
+      "skills": [
+        "控制"
+      ],
+      "tags": [
+        "軟件開發"
+      ]
+    },
+    {
+      "id": "53",
+      "title": "SoC 軟件工程師",
+      "company": "安謀科技（中國）有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/53",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "—",
+      "subject": "—",
+      "place": "上海，深圳",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 25,000 – 33,000",
+      "low": 25000,
+      "published": "2026-10-07",
+      "deadline": null,
+      "skills": [
+        "Linux"
+      ],
+      "tags": [
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "52",
+      "title": "NPU 軟件工程師",
+      "company": "安謀科技（中國）有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/52",
+      "degree": "學士",
+      "experience": "無需經驗",
+      "language": "—",
+      "subject": "—",
+      "place": "上海，深圳",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 25,000 – 33,000",
+      "low": 25000,
+      "published": "2026-10-07",
+      "deadline": null,
+      "skills": [
+        "NPU",
+        "視覺"
+      ],
+      "tags": [
+        "大模型",
+        "視覺感知",
+        "推理與系統"
+      ]
+    },
+    {
+      "id": "22",
+      "title": "軟件開發工程師",
+      "company": "芯潮流 (澳門) 科技一人有限公司",
+      "url": "https://www.mitic.mo/talent/jobs/22",
+      "degree": "碩士",
+      "experience": "無需經驗",
+      "language": "—",
+      "subject": "—",
+      "place": "橫琴/澳門",
+      "kind": "全職",
+      "seats": "2",
+      "salary": "MOP 15,000 – 30,000",
+      "low": 15000,
+      "published": "2026-10-07",
+      "deadline": null,
+      "skills": [
+        "嵌入式"
+      ],
+      "tags": [
+        "大模型"
+      ]
+    }
+  ]
+}
