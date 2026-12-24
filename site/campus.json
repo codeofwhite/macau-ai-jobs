@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:16+08:00",
+  "updated": "2026-12-24T20:35+08:00",
   "jobs": [
     {
       "title": "Technical Officer 技术专员（智能化应用开发）",
@@ -62,6 +62,46 @@
       "end": null
     },
     {
+      "title": "龙岗数据集团实习岗位",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/470394",
+      "company": "龙岗数据集团",
+      "start": "2026-12-23",
+      "end": "2027-01-15",
+      "kind": "实习",
+      "degree": "不限"
+    },
+    {
+      "title": "数创弧光：数据交付策略产品实习生",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/470378",
+      "company": "数创弧光（深圳）科技有限公司",
+      "start": "2026-12-22",
+      "end": "2027-01-22",
+      "kind": "实习",
+      "degree": "不限",
+      "stipend": 5000,
+      "housing": [
+        1000,
+        2000
+      ],
+      "meal": 50,
+      "cohort": "2028"
+    },
+    {
+      "title": "公益AI产品运营岗",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/470376",
+      "company": "益起共创",
+      "start": "2026-12-22",
+      "end": "2027-02-28",
+      "kind": "全职",
+      "degree": "本科及以上"
+    },
+    {
       "title": "昊志机器人2027届校园招聘",
       "city": "广州",
       "source": "港中深招聘板",
@@ -69,6 +109,43 @@
       "company": "昊志机器人",
       "start": "2026-12-21",
       "end": "2027-01-31",
+      "kind": "全职",
+      "degree": "本科及以上"
+    },
+    {
+      "title": "编程猫AI课程设计实习岗",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/470257",
+      "company": "编程猫",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "kind": "实习",
+      "degree": "不限",
+      "perDay": [
+        180,
+        200
+      ]
+    },
+    {
+      "title": "平安产险科技-27届秋招-AI应用和工程研发岗位",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/470228",
+      "company": "平安产险",
+      "start": "2026-11-27",
+      "end": "2026-12-25",
+      "kind": "全职",
+      "degree": "硕士及以上"
+    },
+    {
+      "title": "天龙物流AI物流规划师&财务管培&国际物流管培",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/469923",
+      "company": "天龙物流",
+      "start": "2026-10-19",
+      "end": "2026-12-31",
       "kind": "全职",
       "degree": "本科及以上"
     },
@@ -93,6 +170,17 @@
       "end": "2027-05-31",
       "kind": "全职",
       "degree": "本科及以上"
+    },
+    {
+      "title": "交易系统开发实习生",
+      "city": "深圳",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/469606",
+      "company": "横琴均成资产管理有限公司",
+      "start": "2026-09-18",
+      "end": "2027-09-18",
+      "kind": "实习",
+      "degree": "不限"
     },
     {
       "title": "伺服软件算法工程师",
@@ -159,94 +247,6 @@
       "end": "2027-03-31",
       "kind": "全职",
       "degree": "本科及以上"
-    },
-    {
-      "title": "龙岗数据集团实习岗位",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470394",
-      "company": "龙岗数据集团",
-      "start": "2026-12-23",
-      "end": "2027-01-15",
-      "kind": "实习",
-      "degree": "不限"
-    },
-    {
-      "title": "数创弧光：数据交付策略产品实习生",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470378",
-      "company": "数创弧光（深圳）科技有限公司",
-      "start": "2026-12-22",
-      "end": "2027-01-22",
-      "kind": "实习",
-      "degree": "不限",
-      "stipend": 5000,
-      "housing": [
-        1000,
-        2000
-      ],
-      "meal": 50,
-      "cohort": "2028"
-    },
-    {
-      "title": "公益AI产品运营岗",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470376",
-      "company": "益起共创",
-      "start": "2026-12-22",
-      "end": "2027-02-28",
-      "kind": "全职",
-      "degree": "本科及以上"
-    },
-    {
-      "title": "编程猫AI课程设计实习岗",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470257",
-      "company": "编程猫",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "kind": "实习",
-      "degree": "不限",
-      "perDay": [
-        180,
-        200
-      ]
-    },
-    {
-      "title": "平安产险科技-27届秋招-AI应用和工程研发岗位",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470228",
-      "company": "平安产险",
-      "start": "2026-11-27",
-      "end": "2026-12-25",
-      "kind": "全职",
-      "degree": "硕士及以上"
-    },
-    {
-      "title": "天龙物流AI物流规划师&财务管培&国际物流管培",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/469923",
-      "company": "天龙物流",
-      "start": "2026-10-19",
-      "end": "2026-12-31",
-      "kind": "全职",
-      "degree": "本科及以上"
-    },
-    {
-      "title": "交易系统开发实习生",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/469606",
-      "company": "横琴均成资产管理有限公司",
-      "start": "2026-09-18",
-      "end": "2027-09-18",
-      "kind": "实习",
-      "degree": "不限"
     }
   ]
 }
