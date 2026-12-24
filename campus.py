@@ -1,5 +1,5 @@
 """Read HKUST(GZ)'s public non-faculty job index, following the school's Apply links."""
-from datetime import datetime
+from datetime import datetime, date
 import json
 from pathlib import Path
 import re
@@ -29,7 +29,7 @@ def vacancies(data, now):
 
 from bs4 import BeautifulSoup
 
-KEYS=['算法','机器人','大模型','人工智能','港澳','前海']
+KEYS=['算法','机器人','大模型','人工智能','港澳','前海','实习','AI','开发实习','算法实习']
 BOARD='https://career.cuhk.edu.cn'
 CITIES='广州 深圳 珠海 佛山 惠州 东莞 中山 江门 肇庆 香港 澳门'.split()
 
@@ -46,20 +46,48 @@ def postings(html,today):
         area,kind,degree=[x.strip() for x in a.parent.div.get_text(strip=True).split('｜')]
         city=next((x for x in CITIES if x in area),None)
         title=a.get_text(strip=True)
-        if not city or not re.search(r'机器人|算法|智能|大模型|AI\b|软件|机器学习|视觉|开发|嵌入式|数据|计算机|感知|港澳青年|澳门居民',title,re.I):
+        start=row.select_one('.sousuo_span1').get_text(strip=True).split('：')[-1]
+        if ('实习' in title or kind=='实习') and (today-date.fromisoformat(start)).days>365:
+            continue
+        if not city or not re.search(r'机器人|算法|智能|大模型|(?<![a-z])AI(?![a-z])|软件|机器学习|视觉|开发|嵌入式|数据|计算机|感知|港澳青年|澳门居民',title,re.I):
             continue
         if re.search('比赛|挑战赛|仅限香港|香港青年',title):
             continue
         yield dict(title=title,city=city,source='港中深招聘板',url=BOARD+a['href'],
                    company=row.select_one('.sousuo_list_com').get_text(strip=True),
-                   start=row.select_one('.sousuo_span1').get_text(strip=True).split('：')[-1],
-                   end=end,kind=kind,degree=degree)
+                   start=start,
+                   end=end,kind='实习' if '实习' in title else kind,degree=degree)
+
+
+def intern_pay(html):
+    text=BeautifulSoup(html,'html.parser').get_text(' ',strip=True)
+    if '工作内容描述' not in text:
+        raise ValueError('實習詳情不可讀')
+    desc=re.sub(r'\s+','',text.split('工作内容描述',1)[1])
+    day=re.search(r'日薪(\d+)[-–至](\d+)元/天',desc)
+    if day:
+        return dict(perDay=[int(x) for x in day.groups()])
+    masters=re.search(r'硕士[：:](\d+)元?/月',desc)
+    if masters:
+        result=dict(stipend=int(masters[1]))
+        if '房补：1000-2000/月，非深圳本地大学享有' in desc:
+            result['housing']=[1000,2000]
+        if '餐补每天50打入美团账户' in desc:
+            result['meal']=50
+        cohort=re.search(r'(20\d\d)届本科及以上',desc)
+        if cohort:
+            result['cohort']=cohort[1]
+        return result
+    return {}
 
 
 def save(data, pages):
     now=datetime.now(TZ)
     jobs=vacancies(data,now.strftime('%Y-%m-%d %H:%M:%S'))
     board={j['url']:j for page in pages for j in postings(page,now.date())}
+    for job in board.values():
+        if job['kind']=='实习':
+            job.update(intern_pay(get(job['url'])))
     jobs.extend(sorted(board.values(),key=lambda j:j['start'],reverse=True))
     print('灣區校招與科研',len(jobs))
     Path('site/campus.json').write_text(json.dumps(dict(updated=now.isoformat(timespec='minutes'),jobs=jobs),ensure_ascii=False,indent=2)+'\n',encoding='utf8')

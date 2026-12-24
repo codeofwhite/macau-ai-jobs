@@ -5,3 +5,29 @@
 
 .cities{display:flex;flex-wrap:wrap;gap:14px 22px}.guideCard b{color:#007257;font-size:14px}.guideCard a{margin-right:20px}.guideCard h3{margin:5px 0}.check{background:none;color:#006b54;border:none;padding:10px 0 0;font-size:14px}#guide select{margin:5px 0 12px}
 @media(max-width:740px){#tabs{gap:4px 15px}#tabs button{font-size:13px}#stats{font-size:12px}.guideCard{overflow-wrap:anywhere}}
+#settings,#moreSettings>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 8px;padding:18px;background:#e7f1ec;border-radius:14px}
+#settings label{color:#385950;font-size:13px;align-self:center}
+#settings select,#settings input:not([type=checkbox]){display:block;width:100%;margin-top:5px;color:#183530;font-size:14px;min-width:0}
+#settings input[type=checkbox]{accent-color:#08684e}
+#paySearch{width:100%;cursor:text;margin-top:14px}
+.payRow{margin:10px 0;background:white;border-radius:12px;border:1px solid #dae4df;overflow-wrap:anywhere}
+.payRow[open]{border-color:#188069}
+.payRow summary{display:grid;grid-template-columns:38px 1fr minmax(200px,31%) 12px;align-items:center;gap:12px;cursor:pointer;padding:16px}
+.payRow summary:after{content:'＋';color:#036a52}
+.payRow[open] summary:after{content:'−'}
+.payRow .tag{display:inline-block;margin:5px 6px 0 0}
+.num{color:#5a766e;font-weight:650;font-variant-numeric:tabular-nums}
+.result{text-align:right;font-variant-numeric:tabular-nums}
+.result b{font-size:19px;color:#007558}
+.breakdown{margin:0 16px;padding:12px 16px;background:#f5f8f6;border-radius:10px}
+.breakdown .line{padding:7px 0;border-bottom:1px solid #d7e2dc}
+.refs,.offer{display:flex;gap:10px 18px;flex-wrap:wrap;font-size:14px}
+.offer{margin:14px 16px}.offer input{min-width:0}
+@media(max-width:740px){#settings{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:10px}#settings select,#settings input:not([type=checkbox]){padding:9px 3px;font-size:13px}.payRow summary{grid-template-columns:23px 1fr 12px;padding:12px;gap:5px}.result{grid-column:2;text-align:left}.payRow summary:after{grid-column:3;grid-row:1}.breakdown{margin:0 8px;padding:10px}.offer{display:grid;grid-template-columns:1fr 1fr;margin:10px;gap:6px}.offer>*{min-width:0;padding:9px 3px}#payGroup{max-width:44%;padding:9px 4px}#guide h2{font-size:18px}}
+
+
+#moreSettings{grid-column:1/-1;font-size:14px;color:#01624c}
+#moreSettings summary{cursor:pointer}
+#moreSettings>div{padding:0;margin-bottom:0}
+#basis{margin-top:10px}
+.breakdown select{max-width:100%}

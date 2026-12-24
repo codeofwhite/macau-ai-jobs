@@ -78,16 +78,13 @@ function details(j){
  }
  buttons.append(link('查看招聘原文',j.url,'primary'),save)
  box.append(buttons)
- if(/橫琴|深圳|廣州|珠海|東莞|惠州|肇慶|江門|佛山|中山/.test(j.place)){
-   const subsidy=el('button','核對居民資助條件 ↗','check')
-   subsidy.onclick=()=>{change('benefits');$('#tabs').scrollIntoView()}
-   box.append(subsidy)
- }
+ box.append(incomeLink(j))
 }
 function render(){
  for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-pressed',b.dataset.view===view)
  const guide=$('#guide'),board=$('#board')
- board.hidden=!!guides[view]||view==='bay'||view==='benefits';guide.hidden=!board.hidden
+ board.hidden=!!guides[view]||view==='bay'||view==='benefits'||view==='pay';guide.hidden=!board.hidden
+ if(view==='pay'){incomeBoard();return}
  if(view==='benefits'){benefits();return}
  if(view==='bay'){
    campusBoard().catch(error=>{if(view==='bay')guide.textContent='校招列表讀取失敗';console.error(error)})
@@ -102,7 +99,7 @@ function render(){
   }
   return
  }
- const q=$('input').value.trim().toLowerCase().replaceAll('机器人','機器人').replaceAll('视觉','視覺').replaceAll('软件','軟件').replaceAll('开发','開發').replaceAll('图像','圖像').replaceAll('硕士','碩士').replaceAll('传感器','傳感器').replaceAll('澳门','澳門').replaceAll('横琴','橫琴')
+ const q=$('#board input').value.trim().toLowerCase().replaceAll('机器人','機器人').replaceAll('视觉','視覺').replaceAll('软件','軟件').replaceAll('开发','開發').replaceAll('图像','圖像').replaceAll('硕士','碩士').replaceAll('传感器','傳感器').replaceAll('澳门','澳門').replaceAll('横琴','橫琴')
  const filtered=jobs.filter(j=>(view!=='master'||(fresh(j)&&master(j)))&&(view!=='saved'||fav.has(j.id))&&(!$('#topic').value||j.tags.includes($('#topic').value))&&j.place.includes($('#place').value)&&[j.company,j.title,j.degree,j.subject,j.place,...j.skills,...j.tags].join(' ').toLowerCase().includes(q))
  const order=$('#order').selectedIndex
  filtered.sort((a,b)=>order===1?(b.low??-1)-(a.low??-1):order===2?b.published.localeCompare(a.published):priority(b)-priority(a))
@@ -131,9 +128,10 @@ function render(){
  details(active)
 }
 function change(next){
+ history.replaceState(null,'',next==='pay'?'#income':location.pathname)
  view=next;active=null;$('#board').classList.remove('expanded')
- $('input').value=''
- for(const s of document.querySelectorAll('select'))s.selectedIndex=0
+ $('#board input').value=''
+ for(const s of document.querySelectorAll('#board select'))s.selectedIndex=0
  render()
 }
 async function start(){
@@ -141,12 +139,20 @@ async function start(){
  if(!r.ok)throw Error(r.status)
  const data=await r.json()
  jobs=data.jobs
+ const response=await fetch('campus.json',{cache:'no-store'})
+ if(!response.ok)throw Error(response.status)
+ campusData=await response.json()
+ regional=campusData.jobs
+ if(location.hash==='#income'||location.hash==='#intern'){
+   view='pay'
+   if(location.hash==='#intern')group='intern'
+ }
  for(const tag of new Set(jobs.flatMap(j=>j.tags)))$('#topic').add(new Option(tag,tag))
  $('#stats').textContent=jobs.length+' 個企業職位　·　'+jobs.filter(j=>master(j)&&fresh(j)).length+' 個要求碩士且無需經驗'
  const old=Date.now()-Date.parse(data.updated)>36*3600000
  $('#stamp').textContent=(old?'更新延遲 · ':'更新於 ')+data.updated.slice(0,16).replace('T',' ')+' 澳門'
  for(const b of document.querySelectorAll('#tabs button'))b.onclick=()=>change(b.dataset.view)
- for(const f of document.querySelectorAll('input, select'))f.oninput=()=>{active=null;render()}
+ for(const f of document.querySelectorAll('#board input, #board select'))f.oninput=()=>{active=null;render()}
  render()
 }
 start().catch(e=>{$('#stats').textContent='資料載入失敗，請到 MITIC 核對。';console.error(e)})

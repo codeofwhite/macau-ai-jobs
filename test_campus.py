@@ -1,6 +1,6 @@
 from unittest import TestCase
 from datetime import date
-from campus import postings
+from campus import postings, intern_pay
 
 class RegionalTest(TestCase):
     def test_region_and_date(self):
@@ -14,3 +14,8 @@ class RegionalTest(TestCase):
         self.assertEqual(list(postings(html.replace('深圳','上海'),today)),[])
         self.assertEqual(list(postings(html,date(2027,1,1))),[])
 
+
+    def test_intern_pay(self):
+        self.assertEqual(intern_pay('工作内容描述 日薪180-200元/天'),dict(perDay=[180,200]))
+        self.assertEqual(intern_pay('工作内容描述 硕士：5000/月 房补：1000-2000/月，非深圳本地大学享有 餐补每天50打入美团账户'),dict(stipend=5000,housing=[1000,2000],meal=50))
+        self.assertEqual(intern_pay('工作内容描述 6000-7999'),{})

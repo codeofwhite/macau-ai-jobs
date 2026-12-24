@@ -12,7 +12,7 @@
 <small>MACAO &nbsp; / &nbsp; GREATER BAY AREA</small>
 <h1>AI 與機器人招聘</h1><div id="stats">正在讀取招聘資料…</div>
 </section>
-<div id="tabs"><button data-view="all">企業職位</button><button data-view="master">碩士免經驗</button><button data-view="bay">灣區校招</button><button data-view="benefits">居民資助</button><button data-view="student">在讀與校招</button><button data-view="local">定向渠道</button><button data-view="saved">我的收藏</button></div>
+<div id="tabs"><button data-view="all">企業職位</button><button data-view="pay">月收入榜</button><button data-view="master">碩士免經驗</button><button data-view="bay">灣區校招</button><button data-view="benefits">居民資助</button><button data-view="student">在讀與校招</button><button data-view="local">定向渠道</button><button data-view="saved">我的收藏</button></div>
 <div id="board">
 <div class="tools">
 <input type="search" placeholder="搜尋公司、職位、技術" aria-label="搜尋職位">
@@ -26,5 +26,25 @@
 </div>
 <div id="guide" hidden></div>
 </main>
-<script src="bay.js"></script><script src="app.js"></script>
+<template id="payTemplate">
+<div class="line"><h2>稅前月收入排行</h2><select id="payGroup" aria-label="收入組別"><option value="all">全部職位</option><option value="intern">只看實習</option><option value="entry">碩士免經驗</option><option value="full">非實習</option></select></div>
+<p class="muted">按人民幣月均下限排序，同額並列。假設在標示的灣區內地城市簽約、全程合資格並獲批。補貼分批發放，未扣稅、社保或開支。</p>
+<form id="settings">
+<label>計算方式<select name="includeMode" id="mode"><option value="yes">有條件補貼試算</option><option value="no">只比較底薪</option></select></label>
+<label>每月實習天數<input type="number" name="days" min="1" max="31" required></label>
+<details id="moreSettings"><summary>調整入職月份、比較期、匯率與資格</summary><div>
+<label>入職及申請月<input type="month" name="start" min="2026-11" max="2030-12" required></label>
+<label>全職比較期<select name="months"><option value="12">首 12 個月</option><option value="36">首 36 個月</option></select></label>
+<label>就業時學位<select name="degree"><option value="master">已取得碩士</option><option value="bachelor">已取得學士</option></select></label>
+<label>1 澳門元兌人民幣<input type="number" name="fx" min="0.01" max="10" step="any" required></label>
+<label><input type="checkbox" name="road"> 假設符合職業之路且未領過</label>
+<label><input type="checkbox" name="cn"> 假設符合中國國籍及年齡要求</label>
+</div></details>
+</form>
+<div id="basis" class="muted"></div>
+<div class="muted">實習按出勤月。2026/12/24 參考匯率可調整 · <a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">Rates by ExchangeRate-API ↗</a>。自填報價只存本機。</div>
+<input type="search" placeholder="搜尋公司、地點或職位" aria-label="搜尋收入榜" id="paySearch">
+<div id="payRows"></div>
+</template>
+<script src="bay.js"></script><script src="income.js"></script><script src="app.js"></script>
 </html>

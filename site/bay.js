@@ -37,11 +37,7 @@ function benefits(){
 }
 async function campusBoard(){
  const g=$('#guide')
- g.replaceChildren(el('p','讀取校招列表…'))
- const response=await fetch('campus.json',{cache:'no-store'})
- if(!response.ok) throw Error(response.status)
- const data=await response.json()
- if(view!=='bay')return
+ const data=campusData
  const now=Date.now(), today=new Date(now+28800000).toISOString().slice(0,10)
  const current=data.jobs.filter(j=>!j.end||j.end>=today)
  const select=el('select')
@@ -58,6 +54,7 @@ async function campusBoard(){
    for(const j of matches){
      const card=el('article','','guideCard')
      card.append(el('b',regions[j.city]+' · '+j.source),el('h3',j.title),el('p',j.company),el('div',j.end?j.kind+' · '+j.degree+' · 招聘板截止 '+j.end:'校方編號 '+j.code+' · 申請期及學歷見原文','muted'),link('查看職位',j.url))
+     card.append(incomeLink(j))
      list.append(card)
    }
  }
