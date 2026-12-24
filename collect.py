@@ -10,9 +10,16 @@ BASE='https://www.mitic.mo/talent/jobs'
 TZ=timezone(timedelta(hours=8))
 TECH=re.compile(r'演算|算法|大模型|機器人|機械人|具身|人工智|智慧|智能|圖像|視覺|數據|軟件|軟體|開發|程式|嵌入|編譯|傳感|仿真|加速器|自動化|深度學習|機器學習|強化學習|雲端|網絡安全|資訊安全|AI\b|LLM|NLP|NPU|robot|software|data |machine learning|computer vision',re.I)
 
+session=requests.Session()
+
 def get(url):
     time.sleep(1.5)
-    r=requests.get(url,timeout=35)
+    try:
+        r=session.get(url,timeout=35)
+    except requests.ReadTimeout:
+        print(f'讀取逾時，5 秒後重試一次 {url}',flush=True)
+        time.sleep(5)
+        r=session.get(url,timeout=60)
     r.raise_for_status()
     return r.content
 
