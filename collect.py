@@ -68,7 +68,7 @@ def save(jobs,total):
     data=dict(updated=now.isoformat(timespec='minutes'),total=total,jobs=active)
     OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     channel=ET.Element('channel')
-    for k,v in dict(title='琴澳 AI 職位',link='https://codeofwhite.github.io/macau-ai-jobs/',description='MITIC 人工智能與計算機招聘').items():
+    for k,v in dict(title='灣區 AI 企業職位',link='https://codeofwhite.github.io/macau-ai-jobs/',description='MITIC 人工智能與計算機招聘').items():
         ET.SubElement(channel,k).text=v
     for j in active:
         item=ET.SubElement(channel,'item')

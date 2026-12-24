@@ -18,14 +18,25 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest
       - run: python collect.py
+      - id: regional
+        run: python campus.py
+        continue-on-error: true
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add site/jobs.json site/feed.xml
+          git add site/campus.json site/jobs.json site/feed.xml
           if ! git diff --cached --quiet; then
             git commit -m '更新科技招聘'
             git push
           fi
+    outputs:
+      regional: ${{ steps.regional.outcome }}
+  check-regional:
+    needs: update
+    if: needs.update.outputs.regional == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Regional sources failed, check campus.py logs' && exit 1
   deploy:
     needs: update
     permissions:
