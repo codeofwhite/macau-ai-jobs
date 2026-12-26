@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:06+08:00",
+  "updated": "2026-12-26T15:49+08:00",
   "jobs": [
     {
       "title": "Technical Officer 技术专员（智能化应用开发）",
@@ -60,6 +60,17 @@
       "company": "香港科技大學（廣州）",
       "source": "南沙校區",
       "end": null
+    },
+    {
+      "title": "广州探迹科技实习生招聘：AI品牌营销、HR（SSC）",
+      "city": "广州",
+      "source": "港中深招聘板",
+      "url": "https://career.cuhk.edu.cn/job/view/id/470407",
+      "company": "广州探迹科技有限公司",
+      "start": "2026-12-25",
+      "end": "2027-01-15",
+      "kind": "实习",
+      "degree": "不限"
     },
     {
       "title": "龙岗数据集团实习岗位",
@@ -126,17 +137,6 @@
         180,
         200
       ]
-    },
-    {
-      "title": "平安产险科技-27届秋招-AI应用和工程研发岗位",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470228",
-      "company": "平安产险",
-      "start": "2026-11-27",
-      "end": "2026-12-25",
-      "kind": "全职",
-      "degree": "硕士及以上"
     },
     {
       "title": "天龙物流AI物流规划师&财务管培&国际物流管培",
