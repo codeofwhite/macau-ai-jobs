@@ -1,61 +1,11 @@
 {
-  "updated": "2026-12-31T16:36+08:00",
+  "updated": "2027-01-01T16:55+08:00",
   "jobs": [
     {
       "title": "Technical Officer 技术专员（智能化应用开发）",
       "code": "6833",
       "url": "https://sc.hotjob.cn/wt/HKUSTGZ/web/index/webPositionN310!getOnePosition?postId=180201&recruitType=2&brandCode=1&importPost=0&columnId=2",
       "start": "2026-11-09",
-      "city": "广州",
-      "company": "香港科技大學（廣州）",
-      "source": "南沙校區",
-      "end": null
-    },
-    {
-      "title": "研究助理（前后端开发工程师）",
-      "code": "6755",
-      "url": "https://sc.hotjob.cn/wt/HKUSTGZ/web/index/webPositionN310!getOnePosition?postId=175001&recruitType=2&brandCode=1&importPost=0&columnId=2",
-      "start": "2026-07-13",
-      "city": "广州",
-      "company": "香港科技大學（廣州）",
-      "source": "南沙校區",
-      "end": null
-    },
-    {
-      "title": "研究助理（嵌入式开发工程师）",
-      "code": "6753",
-      "url": "https://sc.hotjob.cn/wt/HKUSTGZ/web/index/webPositionN310!getOnePosition?postId=175201&recruitType=2&brandCode=1&importPost=0&columnId=2",
-      "start": "2026-07-13",
-      "city": "广州",
-      "company": "香港科技大學（廣州）",
-      "source": "南沙校區",
-      "end": null
-    },
-    {
-      "title": "研究助理（AI 算法工程师）",
-      "code": "6726",
-      "url": "https://sc.hotjob.cn/wt/HKUSTGZ/web/index/webPositionN310!getOnePosition?postId=173303&recruitType=2&brandCode=1&importPost=0&columnId=2",
-      "start": "2026-05-21",
-      "city": "广州",
-      "company": "香港科技大學（廣州）",
-      "source": "南沙校區",
-      "end": null
-    },
-    {
-      "title": "研究助理 Research Assistant（IoT-AI-Agent for Vertical Applications）",
-      "code": "6660",
-      "url": "https://sc.hotjob.cn/wt/HKUSTGZ/web/index/webPositionN310!getOnePosition?postId=168601&recruitType=2&brandCode=1&importPost=0&columnId=2",
-      "start": "2025-12-22",
-      "city": "广州",
-      "company": "香港科技大學（廣州）",
-      "source": "南沙校區",
-      "end": null
-    },
-    {
-      "title": "研究助理 Research Assistant（IoT-AI for Wireless）",
-      "code": "6659",
-      "url": "https://sc.hotjob.cn/wt/HKUSTGZ/web/index/webPositionN310!getOnePosition?postId=168701&recruitType=2&brandCode=1&importPost=0&columnId=2",
-      "start": "2025-12-22",
       "city": "广州",
       "company": "香港科技大學（廣州）",
       "source": "南沙校區",
@@ -132,32 +82,6 @@
       "start": "2026-12-21",
       "end": "2027-01-31",
       "kind": "全职",
-      "degree": "本科及以上"
-    },
-    {
-      "title": "编程猫AI课程设计实习岗",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/470257",
-      "company": "编程猫",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "kind": "实习",
-      "degree": "不限",
-      "perDay": [
-        180,
-        200
-      ]
-    },
-    {
-      "title": "戴盟机器人实习岗位",
-      "city": "深圳",
-      "source": "港中深招聘板",
-      "url": "https://career.cuhk.edu.cn/job/view/id/469891",
-      "company": "戴盟机器人",
-      "start": "2026-10-15",
-      "end": "2026-12-31",
-      "kind": "实习",
       "degree": "本科及以上"
     },
     {
